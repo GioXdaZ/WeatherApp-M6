@@ -93,10 +93,11 @@ const lugaresFiltrados = computed(() => {
 .main__title {
   text-align: center;
   margin-bottom: 8px;
+  color: #3E2723;
 }
 .main__subtitle {
   text-align: center;
-  color: #6c757d;
+  color: #5D4037;
   margin-bottom: 24px;
 }
 .search-box {
@@ -106,15 +107,16 @@ const lugaresFiltrados = computed(() => {
 .search-box input {
   padding: 10px 16px;
   border-radius: 30px;
-  border: 1px solid #ccc;
+  border: 1px solid #D7A86E;
   width: 100%;
+  background-color: #FFF8F0;
 }
 .place-card {
-  background-color: #ffffff;
+  background-color: #F5E6D3;
   border-radius: 12px;
   padding: 16px;
   text-align: center;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 12px rgba(62, 39, 35, 0.15);
   transition: transform 0.2s, box-shadow 0.2s;
   height: 100%;
   display: flex;
@@ -124,18 +126,19 @@ const lugaresFiltrados = computed(() => {
 
 .place-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 24px rgba(62, 39, 35, 0.25);
 }
 
 .place-card__name {
   font-size: 1.2rem;
   font-weight: 700;
   margin-bottom: 2px;
+  color: #3E2723;
 }
 
 .place-card__country {
   font-size: 0.9rem;
-  color: #6c757d;
+  color: #5D4037;
   margin-bottom: 8px;
 }
 
@@ -148,17 +151,18 @@ const lugaresFiltrados = computed(() => {
   font-size: 1.5rem;
   font-weight: 700;
   margin-bottom: 2px;
+  color: #3E2723;
 }
 
 .place-card__condition {
   font-size: 0.9rem;
-  color: #6c757d;
+  color: #5D4037;
   margin-bottom: 8px;
 }
 
 .place-card__details {
   font-size: 0.85rem;
-  color: #6c757d;
+  color: #5D4037;
   display: flex;
   gap: 16px;
   margin-bottom: 12px;
@@ -171,11 +175,11 @@ const lugaresFiltrados = computed(() => {
 
 .place-card__details span span {
   font-weight: 600;
-  color: #2c3e50;
+  color: #3E2723;
 }
 
 .btn--primary {
-  background-color: #0d6efd;
+  background-color: #D7A86E;
   color: white;
   padding: 6px 16px;
   border-radius: 30px;
@@ -186,6 +190,6 @@ const lugaresFiltrados = computed(() => {
 }
 
 .btn--primary:hover {
-  background-color: #0b5ed7;
+  background-color: #c49a5e;
 }
 </style>

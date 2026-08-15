@@ -31,7 +31,7 @@ import { RouterLink, RouterView } from 'vue-router';
 /* Estilos globales */
 body {
   font-family: 'Segoe UI', Arial, sans-serif;
-  background-color: #f4f4f4;
+  background-color: #FFF8F0;
   margin: 0;
   padding: 0;
 }
@@ -43,23 +43,25 @@ body {
 }
 
 .header {
-  background-color: #2c3e50;
-  color: white;
+  background-color: #3E2723;
+  color: #FFF8F0;
   padding: 16px 24px;
 }
 
 .header__logo {
   font-size: 24px;
   margin: 0;
+  color: #D7A86E;
 }
 
 .header__nav .nav-link {
-  color: white;
+  color: #FFF8F0;
   text-decoration: none;
   margin-left: 16px;
 }
 
 .header__nav .nav-link:hover {
+  color: #D7A86E;
   text-decoration: underline;
 }
 
@@ -69,8 +71,8 @@ body {
 }
 
 .footer {
-  background-color: #2c3e50;
-  color: #ccc;
+  background-color: #3E2723;
+  color: #000000;
   text-align: center;
   padding: 16px;
   margin-top: auto;
@@ -79,9 +81,10 @@ body {
 .footer__text {
   margin: 0;
   font-size: 14px;
+  color: #000000;
 }
 
 .footer__text strong {
-  color: white;
+  color: #D7A86E;
 }
 </style>

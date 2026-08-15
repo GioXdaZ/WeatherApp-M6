@@ -151,10 +151,10 @@ onMounted(async () => {
 
 <style scoped>
 .detail-card {
-  background-color: #f8f9fa;
+  background-color: #F5E6D3;
   border-radius: 12px;
   padding: 24px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 12px rgba(62, 39, 35, 0.15);
   max-width: 600px;
   margin: 0 auto;
 }
@@ -164,14 +164,76 @@ onMounted(async () => {
   margin-bottom: 16px;
 }
 
+.detail-card__header h2 {
+  color: #3E2723;
+}
+
+.detail-card__header p {
+  color: #5D4037;
+}
+
 .detail-card__body .display-1 {
   font-size: 64px;
 }
 
+.detail-card__body .display-4 {
+  color: #3E2723;
+}
+
+.detail-card__body .fs-4 {
+  color: #5D4037;
+}
+
+.detail-card__body .gap-4 span {
+  color: #5D4037;
+}
+
+.detail-card__body .gap-4 span strong {
+  color: #3E2723;
+}
+
 .forecast-card {
-  background-color: #fff;
+  background-color: #FFF8F0;
   border-radius: 8px;
   padding: 12px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 2px 8px rgba(62, 39, 35, 0.08);
+  border: 1px solid #D7A86E !important;
+}
+
+.forecast-card .fw-bold {
+  color: #3E2723;
+}
+
+.forecast-card .text-muted {
+  color: #5D4037 !important;
+}
+
+.btn--secondary {
+  background-color: transparent;
+  color: #5D4037;
+  padding: 6px 16px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  border: 1px solid #5D4037;
+  transition: background-color 0.2s, color 0.2s;
+  display: inline-block;
+}
+
+.btn--secondary:hover {
+  background-color: #5D4037;
+  color: #FFF8F0;
+}
+
+h3, h4, h5 {
+  color: #3E2723;
+}
+
+.list-unstyled li {
+  color: #5D4037;
+}
+
+.list-unstyled li strong {
+  color: #3E2723;
 }
 </style>
