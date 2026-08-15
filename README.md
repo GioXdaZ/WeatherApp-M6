@@ -43,7 +43,7 @@ Para hacer la interfaz más amigable y cálida, se aplicó una paleta de colores
 4. Abrir el navegador en http://localhost:5173
 
 ## 📦 Estructura del proyecto
-
+```plaintext
 src/
 ├── data/
 │   └── lugares.js          # Lista de ciudades con coordenadas
@@ -58,7 +58,7 @@ src/
 │   └── index.js            # Configuración de rutas (props: true, alias)
 ├── App.vue                 # Layout principal (header, footer, router-view)
 └── main.js                 # Punto de entrada
-
+```
 ## 📝 Commits realizados
 
 | Commit | Descripción |
